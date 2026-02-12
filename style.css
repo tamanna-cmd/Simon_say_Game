@@ -1,0 +1,49 @@
+body{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+.divs {
+    height: 200px;
+    width: 200px;
+    border: 10px solid whitesmoke;
+    border-radius: 20px;
+    margin-right: 10px;
+
+}
+
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+h2{
+    margin-bottom: 80px;
+}
+
+.red{
+    background-color: rgb(202, 105, 26);
+}
+
+.green{
+    background-color: rgb(9, 199, 135);
+}
+
+.blue{
+    background-color: rgb(79, 116, 165);
+}
+
+.purple{
+    background-color: plum;
+}
+
+.flash{
+    background-color: black;
+}
+
+.greyflash{
+    background-color: gray;
+}
